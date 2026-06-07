@@ -18,9 +18,10 @@ github_username:  petertheone
 
 # Build settings
 markdown: kramdown
-plugins_dir:
+plugins:
   - jekyll-feed
   - jekyll-sitemap
+# plugins_dir defaults to _plugins (holds a Ruby 3 compat shim for `jekyll serve`)
 
 permalink: /blog/:title/
 
@@ -32,6 +33,20 @@ collections:
 # todo: maybe move to /feed/ because now it isn't an rss feed
 feed:
   path: /rss/index.xml
+
+# --- Overhaul step 1: hide projects & blog (reversible) ---
+# All project/post files are kept on disk. This block simply stops them from
+# being built/output. To re-activate the content later, delete this block and
+# restore the nav links in _includes/mainnav.html.
+defaults:
+  - scope:
+      type: projects
+    values:
+      published: false
+  - scope:
+      type: posts
+    values:
+      published: false
 
 
 # Exclude from processing.

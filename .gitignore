@@ -1,4 +1,10 @@
 _site
 .sass-cache
+.jekyll-cache
 .jekyll-metadata
+.jekyll-serve.log
+vendor
+.bundle
 Gemfile.lock
+images/peter-orig.jpg
+images/peter-orig-face.jpg

@@ -1,15 +1,14 @@
             <nav id="mainnav">
                 {% assign lang = page.lang | default: site.lang | default: "en" %}
+                {% comment %} overhaul step 1: projects + blog removed from nav (content hidden, files kept). {% endcomment %}
                 {% if lang == "en" %}
                 <ul>
-                    <li><a href="/projects/">Projects</a></li>
-                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/">Home</a></li>
                     <li><a href="/contact/">Contact</a></li>
                 </ul>
                 {% else %}
                 <ul>
-                    <li><a href="/projects/">Projekte</a></li>
-                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/">Start</a></li>
                     <li><a href="/contact/">Kontakt</a></li>
                 </ul>
                 {% endif %}

@@ -26,3 +26,8 @@ gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 # for travis-ci build test
 gem "html-proofer"
 
+# Required on Ruby 3.0+ (removed from stdlib): webrick for `jekyll serve`,
+# rexml for kramdown's HTML parser.
+gem "webrick"
+gem "rexml"
+
