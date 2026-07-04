@@ -3,7 +3,9 @@ layout: reading
 ---
 <main class="reading-main">
     <article class="post">
-        <time class="post-date">{{ page.date | date: "%d.%m.%Y" }}</time>
+        <p class="post-meta">
+            <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>{% assign pub = page.date | date: "%Y-%m-%d" %}{% assign mod = page.last_modified_at | date: "%Y-%m-%d" %}{% if page.last_modified_at and mod != pub %} · <span class="post-updated">{% if page.lang == "de" %}aktualisiert am{% else %}updated{% endif %} {{ page.last_modified_at | date: "%d.%m.%Y" }}</span>{% endif %}
+        </p>
         <h1 class="post-title">{{ page.title }}</h1>
         <div class="post-body">
 {{ content }}

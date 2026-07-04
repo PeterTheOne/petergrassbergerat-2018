@@ -110,6 +110,13 @@
 .post-more:hover { text-decoration: underline; }
 
 /* single post */
+.post-meta {
+    font-size: 0.82rem;
+    color: #999;
+    margin: 0 0 0.75rem;
+}
+.post-updated { color: #8a8a8a; }
+
 .post-title {
     font-size: 2rem;
     font-weight: 700;
