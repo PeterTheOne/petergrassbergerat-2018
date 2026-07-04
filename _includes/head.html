@@ -8,6 +8,27 @@
 
         <title>{% if page.title %}{{ page.title | escape }} - {% endif %}{{ site.title | escape | default: "Peter Grassberger" }}</title>
 
+        {% assign lang = page.lang | default: site.lang | default: "en" %}
+        {% assign share_title = page.title | default: site.title | default: "Peter Grassberger" %}
+        {% assign share_desc = page.description | default: site.description %}
+        <meta name="description" content="{{ share_desc | escape }}" />
+
+        <!-- Open Graph / social share -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="{{ site.title | escape | default: "Peter Grassberger" }}" />
+        <meta property="og:title" content="{{ share_title | escape }}" />
+        <meta property="og:description" content="{{ share_desc | escape }}" />
+        <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+        <meta property="og:image" content="{{ site.url }}/images/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Peter Grassberger" />
+        <meta property="og:locale" content="{% if lang == 'de' %}de_AT{% else %}en_US{% endif %}" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="{{ share_title | escape }}" />
+        <meta name="twitter:description" content="{{ share_desc | escape }}" />
+        <meta name="twitter:image" content="{{ site.url }}/images/og-image.jpg" />
+
         <!--{{#translations}}
         <link rel="alternate" hreflang="{{languageTag}}" href="{{url}}" />
         {{/translations}}-->

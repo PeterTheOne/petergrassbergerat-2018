@@ -1,4 +1,5 @@
 lang: en
+description: "Peter Grassberger, software developer from Graz. Code, Energy Communities, Pirates, Open Spaces."
 url: "https://petergrassberger.com"
 url_other: "https://petergrassberger.at"
 destination: ./_site/en
