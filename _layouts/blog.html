@@ -1,19 +1,18 @@
 ---
-layout: default
+layout: reading
 ---
-
-<section>
-    <h1><a href="/blog/">Blog</a></h1>
+<main class="reading-main">
+    {% assign lang = page.lang | default: site.lang | default: "en" %}
     {% for post in site.posts %}
-    <article class="blog">
-        <span class="createdDate" title="Last modified: {{ post.last_modified_at | date: "%d.%m.%Y" }}">{{ post.date | date: "%d.%m.%Y" }}</span>
-        <h1><a href="{{ post.url }}">{{ post.title }}</a></h1>
-        {% if post.content contains '<!--break-->' %}
-{{ post.content | split:'<!--break-->' | first }}
-        {% else %}
-{{ post.content | truncatewords: 90 }}
-        {% endif %}
-        <p><a href="{{ post.url }}">Read more...</a></p>
+    {% if post.lang == lang %}
+    <article class="post-teaser">
+        <time class="post-date">{{ post.date | date: "%d.%m.%Y" }}</time>
+        <h2 class="post-teaser-title"><a href="{{ post.url }}">{{ post.title }}</a></h2>
+        <div class="post-excerpt">
+        {% if post.content contains '<!--break-->' %}{{ post.content | split:'<!--break-->' | first }}{% else %}<p>{{ post.content | strip_html | truncatewords: 45 }}</p>{% endif %}
+        </div>
+        <p><a class="post-more" href="{{ post.url }}">{% if lang == "de" %}Weiterlesen{% else %}Read more{% endif %} &rarr;</a></p>
     </article>
+    {% endif %}
     {% endfor %}
-</section>
+</main>

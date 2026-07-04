@@ -43,10 +43,6 @@ defaults:
       type: projects
     values:
       published: false
-  - scope:
-      type: posts
-    values:
-      published: false
 
 
 # Exclude from processing.

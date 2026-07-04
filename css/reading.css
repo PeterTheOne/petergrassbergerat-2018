@@ -1,0 +1,155 @@
+/* Reading layout: blog list + posts. Minimal, matches the landing look.
+   Scoped to .reading-* / .post-* so it stays clear of the old style.css. */
+
+.reading-body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 2rem 1.25rem 4rem;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #fbfbfb;
+    color: #1b1b1b;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+}
+
+.reading {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+/* top bar: back link + language switch */
+.reading-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2.75rem;
+}
+
+.reading-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    color: #1b1b1b;
+    text-decoration: none;
+}
+.reading-home-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+.reading-home-text {
+    display: flex;
+    flex-direction: column;
+}
+.reading-home-name {
+    font-weight: 700;
+    font-size: 1.4rem;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+}
+.reading-home:hover .reading-home-name { color: #1c60b8; }
+.reading-home-tagline {
+    margin-top: 0.2rem;
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.45;
+}
+.reading-home-tagline span { white-space: nowrap; }
+.reading-topbar #language ul {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; gap: 0.6rem;
+}
+.reading-topbar #language a {
+    color: #999; text-decoration: none; font-size: 0.8rem;
+    text-transform: uppercase; letter-spacing: 0.05em;
+}
+.reading-topbar #language a:hover { color: #1c60b8; }
+
+.reading-main .reading-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 2rem;
+}
+
+/* post teasers in the list */
+.post-teaser {
+    padding-bottom: 1.75rem;
+    margin-bottom: 1.75rem;
+    border-bottom: 1px solid #ececec;
+}
+.post-teaser:last-child { border-bottom: 0; }
+.post-date {
+    display: block;
+    font-size: 0.82rem;
+    color: #999;
+    margin-bottom: 0.25rem;
+}
+.post-teaser-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem;
+    line-height: 1.25;
+}
+.post-teaser-title a { color: #1b1b1b; text-decoration: none; }
+.post-teaser-title a:hover { color: #1c60b8; }
+.post-excerpt { color: #444; font-size: 0.98rem; }
+.post-excerpt p { margin: 0.4rem 0; }
+.post-more {
+    display: inline-block;
+    margin-top: 0.35rem;
+    color: #1c60b8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.post-more:hover { text-decoration: underline; }
+
+/* single post */
+.post-title {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    margin: 0.25rem 0 1.5rem;
+}
+.post-body { font-size: 1.05rem; }
+.post-body p { margin: 0 0 1.1rem; }
+.post-body a {
+    color: #1b1b1b;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.post-body a:hover { color: #1c60b8; }
+.post-body h2, .post-body h3 { margin: 2rem 0 0.75rem; line-height: 1.25; }
+.post-body img { max-width: 100%; height: auto; border-radius: 6px; }
+.post-body blockquote {
+    margin: 1.25rem 0;
+    padding: 0.25rem 0 0.25rem 1rem;
+    border-left: 3px solid #c3d5e6;
+    color: #555;
+}
+.post-body ul, .post-body ol { padding-left: 1.25rem; }
+
+.post-footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #ececec;
+    font-size: 0.92rem;
+    color: #666;
+}
+.post-footer a { color: #1c60b8; text-decoration: none; }
+.post-footer a:hover { text-decoration: underline; }
+
+.reading-footer {
+    max-width: 680px;
+    margin: 3.5rem auto 0;
+    font-size: 0.82rem;
+    color: #999;
+}
+.reading-footer a { color: #999; }
+.reading-footer a:hover { color: #1c60b8; }

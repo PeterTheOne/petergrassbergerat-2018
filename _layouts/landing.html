@@ -24,16 +24,13 @@
                     <p class="landing-tagline"><span data-key="code" tabindex="0">👨‍💻&nbsp;Code</span> <span data-key="energy" tabindex="0">⚡&nbsp;Energy&nbsp;Communities</span><br> <span data-key="pirates" tabindex="0">🏴‍☠️&nbsp;Pirates</span> <span data-key="open" tabindex="0">🏢&nbsp;Open&nbsp;Spaces</span></p>
 
 {{ content }}
+
+                    <p class="landing-more"><a href="/blog/">Blog &rarr;</a></p>
                 </div>
             </div>
 
             <footer class="landing-footer">
-                {% assign lang = page.lang | default: site.lang | default: "en" %}
-                {% if lang == "de" %}
-                <p>Peter Grassberger · Graz · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" rel="license noopener noreferrer" target="_blank">CC BY-NC-SA 4.0</a> · Keine Cookies, kein Tracking durch Dritte</p>
-                {% else %}
-                <p>Peter Grassberger · Graz · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC-SA 4.0</a> · No cookies, no third-party tracking</p>
-                {% endif %}
+                {% include sitefooter.html %}
             </footer>
         </main>
         <script>

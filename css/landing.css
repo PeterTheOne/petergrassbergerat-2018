@@ -41,7 +41,7 @@
     text-transform: uppercase;
     letter-spacing: 0.06em;
 }
-.landing #language a:hover { color: #d6196b; }
+.landing #language a:hover { color: #1c60b8; }
 
 /* main card: avatar left, content right */
 .landing-card {
@@ -124,7 +124,16 @@
     text-decoration: underline;
     text-underline-offset: 2px;
 }
-.landing-intro a:hover { color: #d6196b; }
+.landing-intro a:hover { color: #1c60b8; }
+
+.landing-more { margin: 0.25rem 0 0; }
+.landing-more a {
+    color: #1c60b8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.98rem;
+}
+.landing-more a:hover { text-decoration: underline; }
 
 /* links: clean list, subtle separators, no chunky buttons */
 .landing-links {
@@ -146,7 +155,7 @@
 
 .landing-link:hover,
 .landing-link:focus {
-    color: #d6196b;
+    color: #1c60b8;
     padding-left: 0.35rem;
 }
 
@@ -171,7 +180,7 @@
 }
 .landing-icon:hover,
 .landing-icon:focus {
-    color: #d6196b;
+    color: #1c60b8;
     transform: translateY(-2px);
 }
 
@@ -183,7 +192,7 @@
 .landing-footer p { margin: 0 0 0.25rem; }
 .landing-impressum { color: #888; }
 .landing-footer a { color: #999; text-decoration: underline; }
-.landing-footer a:hover { color: #d6196b; }
+.landing-footer a:hover { color: #1c60b8; }
 
 /* stack on small screens */
 @media (max-width: 540px) {

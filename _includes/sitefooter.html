@@ -1,0 +1,6 @@
+{% assign lang = page.lang | default: site.lang | default: "en" %}
+{% if lang == "de" %}
+<p>Peter Grassberger · Graz · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" rel="license noopener noreferrer" target="_blank">CC BY-NC-SA 4.0</a> · Keine Cookies, kein Tracking durch Dritte</p>
+{% else %}
+<p>Peter Grassberger · Graz · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener noreferrer" target="_blank">CC BY-NC-SA 4.0</a> · No cookies, no third-party tracking</p>
+{% endif %}

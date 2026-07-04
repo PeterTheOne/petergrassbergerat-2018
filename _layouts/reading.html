@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+{% include head.html %}
+    <body class="reading-body">
+        <div class="reading">
+            <header class="reading-topbar">
+                <a class="reading-home" href="/">
+                    <img class="reading-home-avatar" src="/images/peter-face.jpg" alt="" />
+                    <span class="reading-home-text">
+                        <span class="reading-home-name">Peter Grassberger</span>
+                        <span class="reading-home-tagline"><span>👨‍💻&nbsp;Code</span> <span>⚡&nbsp;Energy&nbsp;Communities</span> <span>🏴‍☠️&nbsp;Pirates</span> <span>🏢&nbsp;Open&nbsp;Spaces</span></span>
+                    </span>
+                </a>
+                {% include languagenav.html %}
+            </header>
+
+{{ content }}
+
+            <footer class="landing-footer reading-footer">
+                {% include sitefooter.html %}
+            </footer>
+        </div>
+    </body>
+</html>

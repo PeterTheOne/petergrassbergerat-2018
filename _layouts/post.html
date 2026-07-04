@@ -1,18 +1,19 @@
 ---
-layout: default
+layout: reading
 ---
-
-<article class="blog">
-    <span class="createdDate" title="Last modified: {{ page.last_modified_at | date: "%d.%m.%Y" }}">{{ page.date | date: "%d.%m.%Y" }}</span>
-    <h1><a href="{{ page.url }}">{{ page.title }}</a></h1>
+<main class="reading-main">
+    <article class="post">
+        <time class="post-date">{{ page.date | date: "%d.%m.%Y" }}</time>
+        <h1 class="post-title">{{ page.title }}</h1>
+        <div class="post-body">
 {{ content }}
-    <footer>
-        <h2>How did you like this post?</h2>
-        <p>
-            Feel free to send your thoughts on
-            <a href="https://twitter.com/PeterTheOne">Twitter</a> or via
-            <a href="mailto:petertheone@gmail.com">E-Mail</a>.
-        </p>
-    </footer>
-
-</article>
+        </div>
+        <footer class="post-footer">
+            {% if page.lang == "de" %}
+            <p>Feedback? Schreib mir auf <a href="https://bsky.app/profile/petertheone.bsky.social" target="_blank" rel="me noopener noreferrer">Bluesky</a>, <a href="https://chaos.social/@PeterTheOne" target="_blank" rel="me noopener noreferrer">Mastodon</a> oder per <a href="mailto:m@petergrassberger.at">E-Mail</a>.</p>
+            {% else %}
+            <p>Feedback? Reach me on <a href="https://bsky.app/profile/petertheone.bsky.social" target="_blank" rel="me noopener noreferrer">Bluesky</a>, <a href="https://chaos.social/@PeterTheOne" target="_blank" rel="me noopener noreferrer">Mastodon</a> or by <a href="mailto:m@petergrassberger.at">email</a>.</p>
+            {% endif %}
+        </footer>
+    </article>
+</main>
