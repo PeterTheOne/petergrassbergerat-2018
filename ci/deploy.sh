@@ -26,14 +26,18 @@ for a in "$@"; do
   esac
 done
 
-echo "==> Building de + en"
-bundle exec jekyll build --config _config.yml,_config_de.yml
-bundle exec jekyll build --config _config.yml,_config_en.yml
+# Build into a dedicated dir, NOT _site/ — a running `jekyll serve --watch`
+# also writes _site/de (with a localhost url) and would otherwise clobber the
+# deploy build mid-run.
+BUILD=".deploy"
+echo "==> Building de + en into $BUILD/"
+bundle exec jekyll build --config _config.yml,_config_de.yml --destination "$BUILD/de"
+bundle exec jekyll build --config _config.yml,_config_en.yml --destination "$BUILD/en"
 
 echo "==> Deploying de -> $REMOTE:$BASE/de/ ${DRY}"
-rsync "${RSYNC_OPTS[@]}" ${DRY:+$DRY} _site/de/ "$REMOTE:$BASE/de/"
+rsync "${RSYNC_OPTS[@]}" ${DRY:+$DRY} "$BUILD/de/" "$REMOTE:$BASE/de/"
 
 echo "==> Deploying en -> $REMOTE:$BASE/en/ ${DRY}"
-rsync "${RSYNC_OPTS[@]}" ${DRY:+$DRY} _site/en/ "$REMOTE:$BASE/en/"
+rsync "${RSYNC_OPTS[@]}" ${DRY:+$DRY} "$BUILD/en/" "$REMOTE:$BASE/en/"
 
 echo "==> Done${DRY:+ (dry-run, nothing uploaded)}"
