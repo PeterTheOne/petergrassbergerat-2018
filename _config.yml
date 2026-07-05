@@ -59,4 +59,4 @@ defaults:
 
 # Settings overridden by language-specific configs
 destination: "/ See _config.yml on how to build this thing"
-exclude: ["vendor", "*.??.html", "Gemfile", "Gemfile.lock", "images/peter-orig.jpg", "images/peter-orig-face.jpg"]
+exclude: ["vendor", "*.??.html", "Gemfile", "Gemfile.lock", "images/peter-orig.jpg", "images/peter-orig-face.jpg", "uploads/grazer-rathaus-orig.jpg"]

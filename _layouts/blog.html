@@ -6,7 +6,7 @@ layout: reading
     {% for post in site.posts %}
     {% if post.lang == lang %}
     <article class="post-teaser">
-        <time class="post-date"{% if post.last_modified_at %} title="{% if lang == 'de' %}Aktualisiert{% else %}Updated{% endif %}: {{ post.last_modified_at | date: '%d.%m.%Y' }}"{% endif %}>{{ post.date | date: "%d.%m.%Y" }}</time>
+        <p class="post-date"><time>{{ post.date | date: "%d.%m.%Y" }}</time>{% assign pub = post.date | date: "%Y-%m-%d" %}{% assign mod = post.last_modified_at | date: "%Y-%m-%d" %}{% if post.last_modified_at and mod != pub %} · <span class="post-updated">{% if lang == "de" %}aktualisiert{% else %}updated{% endif %} {{ post.last_modified_at | date: "%d.%m.%Y" }}</span>{% endif %}</p>
         <h2 class="post-teaser-title"><a href="{{ post.url }}">{{ post.title }}</a></h2>
         <div class="post-excerpt">
         {% if post.content contains '<!--break-->' %}{{ post.content | split:'<!--break-->' | first }}{% else %}<p>{{ post.content | strip_html | truncatewords: 45 }}</p>{% endif %}

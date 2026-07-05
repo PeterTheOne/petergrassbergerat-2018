@@ -11,8 +11,15 @@
                         <span class="reading-home-tagline"><span>👨‍💻&nbsp;Code</span> <span>⚡&nbsp;Energy&nbsp;Communities</span> <span>🏴‍☠️&nbsp;Pirates</span> <span>🏢&nbsp;Open&nbsp;Spaces</span></span>
                     </span>
                 </a>
-                {% include languagenav.html %}
+                <div class="reading-topright">
+                    {% include languagenav.html %}
+                    {% include feedlink.html %}
+                </div>
             </header>
+
+            {% if page.layout == "post" %}
+            <p class="post-back"><a href="/blog/">&larr; Blog</a></p>
+            {% endif %}
 
 {{ content }}
 
