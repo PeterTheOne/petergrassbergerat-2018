@@ -6,6 +6,11 @@ date: 2026-07-04 09:00:00 +0200
 tags: Graz, Gemeinderat, Demokratie
 permalink: /blog/ersatzmitglieder-gemeinderat/
 og_image: /uploads/grazer-rathaus-og.jpg
+share:
+  bluesky: "https://bsky.app/profile/petertheone.bsky.social/post/3mpv2ebljgk2h"
+  mastodon: "https://chaos.social/@PeterTheOne/116866181357042591"
+  instagram: "https://www.instagram.com/p/DaZ04siDQYh/"
+  facebook: "https://www.facebook.com/petergrassberger/posts/pfbid0SqqBy3hQf4cV3e9x83J1XUxnDTf6nbtr4HnWurQPLNTrRzvzrrX2DK4RnKe2EDvrl"
 ai_note: "Bei der Recherche und beim Formulieren dieses Textes haben mir die KI-Modelle Claude Sonnet 5 und Opus 4.8 geholfen. Die Auswahl, die Prüfung der Quellen und die Verantwortung für den Inhalt liegen bei mir."
 ---
 

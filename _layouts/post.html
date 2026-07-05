@@ -11,7 +11,10 @@ layout: reading
 {{ content }}
         </div>
         <footer class="post-footer">
-            {% if page.lang == "de" %}
+            {% if page.share %}
+            <p>Diese Idee findet ihr auch auf{% if page.share.bluesky %} <a href="{{ page.share.bluesky }}" target="_blank" rel="noopener">Bluesky</a>,{% endif %}{% if page.share.mastodon %} <a href="{{ page.share.mastodon }}" target="_blank" rel="noopener">Mastodon</a>,{% endif %}{% if page.share.instagram %} <a href="{{ page.share.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}{% if page.share.facebook %} und <a href="{{ page.share.facebook }}" target="_blank" rel="noopener">Facebook</a>{% endif %}. Teilt oder kommentiert sie gern.</p>
+            <p>Feedback auch gern per <a href="mailto:m@petergrassberger.at">E-Mail</a>.</p>
+            {% elsif page.lang == "de" %}
             <p>Feedback? Schreib mir auf <a href="https://bsky.app/profile/petertheone.bsky.social" target="_blank" rel="me noopener noreferrer">Bluesky</a>, <a href="https://chaos.social/@PeterTheOne" target="_blank" rel="me noopener noreferrer">Mastodon</a> oder per <a href="mailto:m@petergrassberger.at">E-Mail</a>.</p>
             {% else %}
             <p>Feedback? Reach me on <a href="https://bsky.app/profile/petertheone.bsky.social" target="_blank" rel="me noopener noreferrer">Bluesky</a>, <a href="https://chaos.social/@PeterTheOne" target="_blank" rel="me noopener noreferrer">Mastodon</a> or by <a href="mailto:m@petergrassberger.at">email</a>.</p>
